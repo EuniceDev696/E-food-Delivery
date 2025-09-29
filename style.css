@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(195, 30, 210);
+}
+.container{
+    margin-top: 60px;
+    width: 300px;
+    height: 350px;
+    border: 1px solid #fff;
+    background-color: rgb(255, 255, 255);
+    color: #333;
+}
+table{
+    padding-top: 50px;
+}
+table tr{
+    line-height: 30px;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delivery</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <center>
+        <div class="container">
+      <form action="">
+        <h1>E-Food Delivery</h1>
+        <table>
+
+          <tr>
+            <td><label for="location">Current Location:</label></td>
+            <td><select name="" id="elocation">
+                <option value="">Lagos</option>
+                <option value="">Ibadan</option>
+                <option value="">Abeokuta</option>
+            </select></td>
+          </tr>
+
+          <tr>
+            <td><label for="weight">Weight:</label></td>
+            <td><input type="number" id="weight" placeholder="Enter Weight in Kg"></td>
+          </tr>
+
+          <tr>
+            <td><label for="dest">Destination:</label></td>
+            <td><select name="" id="dest">
+                <option value="">Lagos</option>
+                <option value="">Ibadan</option>
+                <option value="">Abeokuta</option>
+            </select></td>
+          </tr>
+
+          <tr>
+            <td><label for="checkBox">Express Delivery</label></td>
+            <td><input type="checkbox" id="checkBox"></td>
+          </tr>
+        </table>
+      </form>
+                <button onclick="keyPress()">Check</button>
+      </div>
+      <script src="script.js"></script>
+    </center>
+  </body>
+</html>
